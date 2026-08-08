@@ -18,7 +18,8 @@ public class AudioManager : MonoBehaviour
             instance = this;
         else
             Destroy(this.gameObject);
-        Play2DSound(backgroundMusic, true);
+        if(backgroundMusic)
+            Play2DSound(backgroundMusic, true);
     }
 
     public void Play3DSound(Vector3 position, AudioClip clip)
@@ -41,6 +42,8 @@ public class AudioManager : MonoBehaviour
         audioSource.Play();
         if (isBackground)
             backgroundMusicObject = audioSource;
+        else
+            Destroy(audioSource.gameObject, clip.length);
     }
 
     public void PlayBackgroundMusic()
