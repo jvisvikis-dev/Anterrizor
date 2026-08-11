@@ -1,4 +1,3 @@
-using Unity.Android.Gradle.Manifest;
 using Unity.Cinemachine;
 using Unity.Mathematics;
 using UnityEngine;
