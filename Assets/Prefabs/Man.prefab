@@ -12,6 +12,7 @@ GameObject:
   - component: {fileID: 2276561323710694519}
   - component: {fileID: 4986173719011687035}
   - component: {fileID: 837688017794724496}
+  - component: {fileID: 997005687258843703}
   m_Layer: 0
   m_Name: Man
   m_TagString: Untagged
@@ -72,16 +73,15 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   agent: {fileID: 837688017794724496}
   npcDestinations: []
-  animator: {fileID: 0}
+  animator: {fileID: 2056220806437495655}
   rigidbodies:
-  - {fileID: 0}
-  mainRigidbody: {fileID: 0}
+  - {fileID: 997005687258843703}
   rageVoiceLines: []
   rageChatLines:
   - Stupid FUCK!
   - OMGGG what a shitcunt
   gamerTag: Ant Hater 2000
-  flyForce: 500
+  flyForce: 1200
   isRed: 0
   state: 0
 --- !u!195 &837688017794724496
@@ -106,6 +106,33 @@ NavMeshAgent:
   m_BaseOffset: 1
   m_WalkableMask: 4294967295
   m_ObstacleAvoidanceType: 4
+--- !u!54 &997005687258843703
+Rigidbody:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3414137641712851513}
+  serializedVersion: 4
+  m_Mass: 1
+  m_Drag: 0
+  m_AngularDrag: 0.05
+  m_CenterOfMass: {x: 0, y: 0, z: 0}
+  m_InertiaTensor: {x: 1, y: 1, z: 1}
+  m_InertiaRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ImplicitCom: 1
+  m_ImplicitTensor: 1
+  m_UseGravity: 1
+  m_IsKinematic: 0
+  m_Interpolate: 0
+  m_Constraints: 0
+  m_CollisionDetection: 0
 --- !u!1001 &5267489237742854403
 PrefabInstance:
   m_ObjectHideFlags: 0
